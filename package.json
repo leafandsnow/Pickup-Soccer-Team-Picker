@@ -1,0 +1,17 @@
+{
+  "name": "random-group",
+  "version": "1.0.0",
+  "private": true,
+  "description": "扫码随机分组：发起人选 7/8 人，微信扫码填姓名，自动随机进入三个区块，24 小时自动清空",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ioredis": "^6.2.0"
+  }
+}

@@ -1,0 +1,18 @@
+# Render Blueprint: free Node web service
+# Persistent data requires a free Upstash Redis instance; put its rediss:// URL
+# into the REDIS_URL environment variable after the service is created.
+services:
+  - type: web
+    name: random-group
+    runtime: node
+    region: singapore
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: REDIS_URL
+        sync: false
